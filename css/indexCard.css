@@ -1,0 +1,53 @@
+.cardblock{
+  margin: 10px auto;
+  width: 470px;
+}
+
+.cardblock h1{
+  font-weight: 400;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+h3 {
+  margin: 0;
+  padding-bottom: .3em;
+  font-size: 1.1em;
+}
+
+p {
+  margin: 0;
+  padding: 0 0 .5em;
+}
+
+.pane {
+  background: #d4f9ff;  
+  padding: 10px 20px 10px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+
+}
+
+.descr.visible{
+  display: block;
+}
+
+.descr{
+  display: none;
+}
+
+.cardblock h3{
+  text-align: center;
+}
+
+.remove-button {
+  font-size: 110%;
+  color: #246E79;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  float: right;
+}

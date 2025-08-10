@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Lavish';
+    src: url('fonts/Lavishly.woff2') format('woff2');
+}
+
+.m{
+    width: 1152px;
+    margin: 0 auto;
+    font-family: 'Lavish', sans-serif;
+}
+
+header nav{
+    display: flex;
+    width: 1112px;  
+}
+
+ul{
+    list-style: none;
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+    margin-top: 19px;
+    margin-bottom: 46px;
+}
+
+a{
+    text-decoration: none;
+    color: #828282;
+}
+
+.logo{
+    margin-top: 14px;
+    margin: auto;
+}
+
+li{
+    padding-right: 10px;
+}
+
+header{
+    margin-left: 20px; 
+}
+
+.line{
+    width: 1112px;
+    background-color: #E1E1E1;
+    height: 1px;
+    text-align: center;
+    margin: auto;
+}
+
+section{
+    margin-left: 20px;
+    margin-right: 20px;
+}

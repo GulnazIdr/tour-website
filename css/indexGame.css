@@ -1,0 +1,105 @@
+.game{
+    color: white;
+    font-family: 'Khula', sans-serif;
+    height: 80vh;
+    overflow: hidden;
+    text-align: center;
+    margin-top: 85px;
+}
+
+.game a{
+    color: white;
+}
+
+.game a:hover{
+    color: #16D9E3;
+}
+
+.game .start{
+    font-size: 1.5rem;
+}
+
+.game h1{
+    line-height: 1.4;
+    font-size: 4rem;
+}
+
+.screen h3{
+    padding-bottom: 30px;
+}
+
+.game .screen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    width: 100vw;
+    transition: margin 0.5s ease-out;
+    background: linear-gradient(90deg, #246E79 0%, #acd7de 100%);
+}
+
+.game .time-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+.game .time-list li{
+    margin: 10px;
+}
+
+.time-btn{
+    background-color: transparent;
+    border: 2px solid #C0C0C0;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+    padding: .5rem 1rem;
+    font-size: 1.5rem;
+}
+
+.time-btn:hover{
+    border: 2px solid #16D9E3;
+    color: #16D9E3;
+}
+
+.game .hide{
+    opacity: 0;
+}
+
+.game .primary{
+    color: #0a7379;
+}
+
+.game .board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(118.38deg, #acfdff -4.6%, #485563 200.44%);
+    box-shadow: -8px -8px 20px #2A333D, 10px 7px 20px #475462;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.game .circle{
+    position: absolute;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.screen.up{
+    margin-top: -80vh;
+}
+
+#restart-button{
+    width: 130px;
+    height: 50px;
+    font-size: 18px;
+    margin-top: 40px;
+}

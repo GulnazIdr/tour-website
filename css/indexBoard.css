@@ -1,0 +1,66 @@
+#clearBtn, .startbtn, .red, .blue, .green{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+#clearBtn{
+    margin-left: 100px;
+}
+
+.startbtn{
+    margin-left: 10px;
+}
+
+.line{
+    width: 887px;
+    background-color: #000000;
+    height: 1px;
+    text-align: center;
+    margin: 71px auto;
+    margin-bottom: 54px;
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    overflow: hidden;
+    max-width: 400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    max-height: 400px;
+    margin-top: 150px;
+}
+
+.square{
+    width: 4px;
+    height: 4px;
+    background-color: #1d1d1d;
+    box-shadow: 0 0 2px #000;
+}
+
+.square:hover{
+    transition-duration: 0s;
+}
+
+.colors{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.red{
+    background-color: red;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.green{
+    background-color: green;
+}

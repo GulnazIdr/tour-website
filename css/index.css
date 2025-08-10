@@ -1,0 +1,268 @@
+.line{
+    width: 887px;
+    background-color: #000000;
+    height: 1px;
+    text-align: center;
+    margin: 71px auto;
+    margin-bottom: 54px;
+}
+
+/* main */
+
+.main{
+    display: flex;
+    background-color: #acd7de;
+    justify-content: center;
+    margin-top: 85px;   
+}
+
+.main img{
+    margin-top: 18px;
+}
+
+.header-content{
+    padding-top: 30px;
+    max-width: 450px;
+}
+
+h1{
+    font-weight: 400;
+    font-size: 43px;
+    line-height: 48px;
+}
+
+.header-content h2{
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 30px;
+    padding-top: 20px;
+    text-align: left;
+}
+
+.header-content button{
+    width: 170px;
+    height: 60px;
+    margin-top: 20px;
+}
+
+/* desnitation-slider */
+
+.desnitation-slider{
+    text-align: center;
+}
+
+.desnitation-slider h2{
+    text-align: center;
+    margin-top: 80px;
+}
+
+.slider-photos{
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 50px;
+    margin-left: 98px;
+    margin-right: 98px;
+}
+
+.desnitation-slider button{
+    margin: 30px auto;
+    width: 120px;
+    height: 45px;
+    border-radius: 10px;
+}
+
+/* book-choices */
+
+.trips{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 23px 98px 0 98px;
+}
+
+.trip{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.trip img{
+    width: 250px;
+    height: 172px;
+}
+
+.trip-title{
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 17px;
+    text-align: center;
+    margin-top: 22px;
+}
+
+.trip-descr{
+    width: 250px;
+    text-align: center;
+    padding-top: 11px;
+    color: rgb(81, 80, 80);
+    padding-bottom: 11px;
+}
+
+.trip a{
+    color: grey;
+}
+
+/* news */
+
+.news-blocks{
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 42px;
+    text-align: center;
+}
+
+.news-content{
+    background-color: #246E79;
+    height: 100px;
+    border-radius: 0 0 10px 10px;
+    color: white;
+}
+
+.news-title{
+    padding-top: 10px;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 22px;
+    text-align: center;
+    padding-bottom: 12px;   
+}
+
+.news-content a{
+    color: white;
+}
+
+/* articles */
+
+.articles-block{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 36px;
+}
+
+.articles p{
+    padding-top: 10px;
+    font-weight: 300;
+    font-size: 18px;
+    text-align: center;
+}
+
+.article img{
+    width: 155px;
+    height: 145px;
+}
+
+.article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.name{
+    text-align: center;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+/* about-us */
+
+.about-us{
+    margin-top: 50px;
+    background-color: #acd7de;
+    padding-bottom: 70px;
+}
+
+.about-us h2{
+    padding-top: 50px;
+}
+
+.fact-title{
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.fact-descr{
+    margin: auto;
+}
+
+.expreinces{
+    display: flex;
+    gap: 54px;
+    justify-content: center;
+    margin-top: 52px;
+}
+
+.experience img{
+    width: 40px;
+    height: 40px;
+}
+
+.experience{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    width: 195px;
+
+}
+
+/* offer-email */
+
+.offer-email{
+    width: 57%;
+    margin: 0 auto;
+}
+
+.content{
+    display: flex;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.user-input{
+    display: flex;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-top: 30px;
+}
+
+.user-input form input{
+    width: 312px;
+    height: 64px;
+    border-color: rgb(209, 209, 209);
+    border-radius: 10px 0 0 10px;
+}
+
+.user-input form input::placeholder{
+    padding-left: 23px;
+    font-size: 12px;
+}
+
+.send-btn{
+    width: 132px;
+    height: 66px;
+    background-color: #246E79;
+    border: none;
+    border-radius: 0 5px 5px 0;
+}
+
+.offer-block p{
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    padding-top: 50px;
+}

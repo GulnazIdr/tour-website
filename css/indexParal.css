@@ -1,0 +1,244 @@
+.scroll, .scroll2{
+    height: 50px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.scroll{
+    background-image: url('images/bali.jpg');
+}
+
+.scroll2{
+    background-image: url('images/china.jpg');
+}
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#boxercontainer{
+    color: #fff;
+    background-color: white;;
+    margin: 0 auto;
+    position: relative;
+    padding-bottom: 45%;
+    background-position: 50% 50%;
+    overflow: hidden;
+}
+
+#boxercontainer div{
+    position: absolute;
+    width: 30%;
+    left: 120px;
+    top: 20px;
+    border: 6px solid #2c7c88;;
+    padding: 2rem;
+    font-size: 1.2rem;
+    background: rgb(206, 205, 205);
+}
+
+#boxercontainer img{
+    position: absolute;
+    bottom: -35px;
+    right: 50px;
+    width: 40%;
+    filter: drop-shadow(-200px 200px 50px #000);
+    padding: 1rem;
+    z-index: 2;
+}
+
+#boxercontainer h1{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 400;
+    margin: 0;
+    color: #2c7c88;
+}
+
+#boxercontainer p{
+    position: relative;
+    line-height: 1.5;
+    margin: 1rem;
+    z-index: 1;
+    color: #2c7c88;
+}
+
+button{
+    background-color: #246E79;
+    border: none;
+    border-radius: 13px;
+    color: white;
+    cursor: pointer;
+}
+
+h2{
+    text-align: center;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+footer .logo{
+    margin: auto;
+}
+
+footer .line {
+    width: 250px;
+    margin: 0;
+    height: 1px;
+    text-align: center;
+    background-color: grey;
+}
+
+/* header */
+
+header{
+    display: flex;
+    justify-content: center;
+    background-color: #acd7de;
+}
+
+header .logo{
+    margin: 0 120px 20px 120px;
+
+}
+
+header nav{
+    display: flex;
+}
+
+.left{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 44px;
+}
+
+.left li, .right li{
+    padding-right: 20px;
+}
+
+ul{
+    list-style: none;
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+}
+
+header .logo{
+    padding-top: 20px;
+}
+
+.right{
+    margin-right: 44px;
+}
+
+/* footer */
+
+footer{
+    background-color: #246E79;
+    padding-bottom: 61px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+footer p{
+    color: white;
+}
+
+.footer-title{
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.title-info{
+    font-weight: 400;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.email, .phone, .descr-info{
+    font-weight: 300;
+    color: #e1e1e1;
+    line-height: 18px;
+}
+
+footer a{
+    font-weight: 100;
+    color: #e1e1e1;
+    line-height: 18px;
+}
+
+.navigation{
+    display: flex;
+    padding-top: 33px;
+    gap: 80px;
+    margin: 20px auto;
+}
+
+.info{
+    width: 330px;
+}
+
+.info button{
+    background-color: #acd7de;
+    color: #246E79;
+    width: 100px;
+    height: 30px;
+}
+
+.apps img{
+    width: 17px;
+    height: 17px;
+}
+
+.apps{
+    display: flex;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+footer ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.user-sub input {
+    width: 250px;
+    background: none;
+    border: none;
+}
+
+.user-sub{
+    margin-top: 80px;   
+}
+
+.user-sub input::placeholder{
+    color: white;
+}
+
+.subscribe-btn {
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    margin-top: 9px;
+}

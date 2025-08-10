@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/indexGame.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <script src="../js/loadHeader.js"></script>
+
+    <div id="game" class="game">
+        <div class="screen">
+            <h1>Aim Training</h1>
+            <a href="#" id="start" class="start">Start game</a>
+        </div>
+
+        <div class="screen">
+            <h1>Choose time</h1>
+            <ul class="time-list" id="time-list">
+                <li>
+                    <button class="time-btn" data-time="10">
+                        10 s
+                    </button>
+                </li>
+                <li>
+                    <button class="time-btn" data-time="20">
+                        20s
+                    </button>
+                </li>
+                <li>
+                    <button class="time-btn" data-time="30">
+                        30s
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="screen">
+            <h3>Осталось <span id="time">00:00</span></h3>
+            <div class="board" id="board"></div>
+            <button id="restart-button">Restart</button>
+        </div>
+
+    </div>
+    
+    <div id="footer-placeholder"></div>
+    <script src="../js/loadFooter.js"></script>
+
+    <script src="../js/indexGame.js"></script>
+</body>
+</html>
